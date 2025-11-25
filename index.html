@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Welcome to Java Bliss Coffee</title>
+    <link rel="stylesheet" href="bs/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <script src="bs/bootstrap-5.3.8-dist/js/bootstrap.min.js"></script>
+
+   <style>
+        .brand-section {
+            color: rgb(0, 0, 0);
+            padding: 60px 0;
+            text-align: center;
+            background-color: #f8f9fa; 
+        }
+        .feature-box {
+            padding: 30px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            text-align: center;
+        }
+        .footer {
+            background-color: #333;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+    </style>
+    
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Java Bliss</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="menu.html">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <section class="brand-section"> 
+        <div class="container"> 
+            <h1 class="display-4">Welcome to Java Bliss Coffee</h1> 
+            <p class="lead">Your favorite place for fresh brewed coffee, cozy vibes, and delicious treats!</p> 
+            <a href="#menu" class="btn btn-light btn-lg">Explore Our Menu</a> 
+        </div> 
+    </section>
+
+   <section id="features" class="container mt-5">
+        <div class="row text-center">
+            <div class="col-md-4">
+                <div class="feature-box">
+                    <h3>Freshly Brewed</h3>
+                    <p>Enjoy freshly brewed coffee, made with the finest beans.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="feature-box">
+                    <h3>Cozy Ambience</h3>
+                    <p>Relax in our cozy environment with comfortable seating.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="feature-box">
+                    <h3>Delicious Pastries</h3>
+                    <p>Try our freshly baked pastries and cakes to accompany your coffee.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="container mt-5">
+    <h2 class="text-center mb-4">Our Menu</h2>
+    <div class="row">
+     
+        <div class="col-md-4 mb-4">
+            <div class="card">
+                <img src="images/espresso.png" class="card-img-top" alt="Espresso" style="height: 250px; object-fit: cover;">
+                <div class="card-body">
+                    <h5 class="card-title">Espresso</h5>
+                    <p class="card-text">A strong, rich espresso shot to start your day right.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="card">
+                <img src="images/latte.png" class="card-img-top" alt="Latte" style="height: 250px; object-fit: cover;">
+                <div class="card-body">
+                    <h5 class="card-title">Latte</h5>
+                    <p class="card-text">A smooth and creamy latte, perfect for any time of the day.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="card">
+                <img src="images/croissants.png" class="card-img-top" alt="Croissant" style="height: 250px; object-fit: cover;">
+                <div class="card-body">
+                    <h5 class="card-title">Croissants</h5>
+                    <p class="card-text">A buttery, flaky pastry that's the perfect companion to your morning coffee or an afternoon treat.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+
+        <div class="col-md-4 mb-4">
+            <div class="card">
+                <img src="images/pain au chocolat.jpg" class="card-img-top" alt="Pain au chocolat" style="height: 250px; object-fit: cover;">
+                <div class="card-body">
+                    <h5 class="card-title">Pain au chocolat</h5>
+                    <p class="card-text">Rich, decadent layers of buttery pastry filled with smooth, melted chocolate—your sweet indulgence in every bite.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="card">
+                <img src="images/crepe.jpg" class="card-img-top" alt="Crepe" style="height: 250px; object-fit: cover;">
+                <div class="card-body">
+                    <h5 class="card-title">Crepe</h5>
+                    <p class="card-text">A delicate, thin pancake folded over your favorite fillings—whether sweet or savory, it's a classic French favorite.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="card">
+                <img src="images/macarons.jpg" class="card-img-top" alt="Macaron" style="height: 250px; object-fit: cover;">
+                <div class="card-body">
+                    <h5 class="card-title">Macaron</h5>
+                    <p class="card-text">A light, airy almond meringue sandwich with a variety of delicious fillings—perfect for those who love a little sweetness and sophistication.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <footer class="footer">
+        <p>&copy; 2025 Java Bliss Coffee. All Rights Reserved.</p>
+        <p>Follow us on <a href="#" class="text-light">Instagram</a> and <a href="#" class="text-light">Facebook</a></p>
+    </footer>
+
+</body>
+</html>
